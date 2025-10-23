@@ -1,0 +1,15 @@
+C:\Users\Vito\Desktop\apa101\Downcasting, Implicit-Explicit (Operator overloading)\bin\Debug\net8.0\Downcasting, Implicit-Explicit (Operator overloading).exe
+C:\Users\Vito\Desktop\apa101\Downcasting, Implicit-Explicit (Operator overloading)\bin\Debug\net8.0\Downcasting, Implicit-Explicit (Operator overloading).deps.json
+C:\Users\Vito\Desktop\apa101\Downcasting, Implicit-Explicit (Operator overloading)\bin\Debug\net8.0\Downcasting, Implicit-Explicit (Operator overloading).runtimeconfig.json
+C:\Users\Vito\Desktop\apa101\Downcasting, Implicit-Explicit (Operator overloading)\bin\Debug\net8.0\Downcasting, Implicit-Explicit (Operator overloading).dll
+C:\Users\Vito\Desktop\apa101\Downcasting, Implicit-Explicit (Operator overloading)\bin\Debug\net8.0\Downcasting, Implicit-Explicit (Operator overloading).pdb
+C:\Users\Vito\Desktop\apa101\Downcasting, Implicit-Explicit (Operator overloading)\obj\Debug\net8.0\Downcasting, Implicit-Explicit (Operator overloading).GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Vito\Desktop\apa101\Downcasting, Implicit-Explicit (Operator overloading)\obj\Debug\net8.0\Downcasting, Implicit-Explicit (Operator overloading).AssemblyInfoInputs.cache
+C:\Users\Vito\Desktop\apa101\Downcasting, Implicit-Explicit (Operator overloading)\obj\Debug\net8.0\Downcasting, Implicit-Explicit (Operator overloading).AssemblyInfo.cs
+C:\Users\Vito\Desktop\apa101\Downcasting, Implicit-Explicit (Operator overloading)\obj\Debug\net8.0\Downcasting, Implicit-Explicit (Operator overloading).csproj.CoreCompileInputs.cache
+C:\Users\Vito\Desktop\apa101\Downcasting, Implicit-Explicit (Operator overloading)\obj\Debug\net8.0\Downcasting, Implicit-Explicit (Operator overloading).sourcelink.json
+C:\Users\Vito\Desktop\apa101\Downcasting, Implicit-Explicit (Operator overloading)\obj\Debug\net8.0\Downcasting, Implicit-Explicit (Operator overloading).dll
+C:\Users\Vito\Desktop\apa101\Downcasting, Implicit-Explicit (Operator overloading)\obj\Debug\net8.0\refint\Downcasting, Implicit-Explicit (Operator overloading).dll
+C:\Users\Vito\Desktop\apa101\Downcasting, Implicit-Explicit (Operator overloading)\obj\Debug\net8.0\Downcasting, Implicit-Explicit (Operator overloading).pdb
+C:\Users\Vito\Desktop\apa101\Downcasting, Implicit-Explicit (Operator overloading)\obj\Debug\net8.0\Downcasting, Implicit-Explicit (Operator overloading).genruntimeconfig.cache
+C:\Users\Vito\Desktop\apa101\Downcasting, Implicit-Explicit (Operator overloading)\obj\Debug\net8.0\ref\Downcasting, Implicit-Explicit (Operator overloading).dll
